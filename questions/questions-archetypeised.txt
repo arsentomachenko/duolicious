@@ -6326,7 +6326,7 @@
       "information": 0.35158297800347516
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "wholesomeness",
       "responses": [
         9,
@@ -31787,7 +31787,7 @@
       "information": 0.08609314708321947
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "wholesomeness",
       "responses": [
         0,
@@ -31948,7 +31948,7 @@
       "information": 0.08487632738304124
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "wholesomeness",
       "responses": [
         6,
@@ -49635,7 +49635,7 @@
       "information": 0.3268014329305571
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "trust",
       "responses": [
         2,
@@ -64355,7 +64355,7 @@
       "information": 0.14415154241433567
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "trust",
       "responses": [
         9,
@@ -67046,7 +67046,7 @@
       "information": 0.12662301194866898
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "trust",
       "responses": [
         6,
@@ -105824,7 +105824,7 @@
       "information": 0.20392119685194507
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "traditionalism about love",
       "responses": [
         9,
@@ -106675,7 +106675,7 @@
       "information": 0.19614404732685584
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "traditionalism about love",
       "responses": [
         5,
@@ -130135,7 +130135,7 @@
       "information": 0.03684662649605755
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "traditionalism about love",
       "responses": [
         0,
@@ -159920,7 +159920,7 @@
       "information": 0.12013913058611889
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "thrill-seeking",
       "responses": [
         2,
@@ -167004,7 +167004,7 @@
       "information": 0.07759000051243067
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "thrill-seeking",
       "responses": [
         10,
@@ -168568,7 +168568,7 @@
       "information": 0.0705287410760018
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "thrill-seeking",
       "responses": [
         5,
@@ -180137,7 +180137,7 @@
       "information": 0.4488976220898759
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "thriftiness",
       "responses": [
         7,
@@ -193546,7 +193546,7 @@
       "information": 0.20415045456380024
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "thriftiness",
       "responses": [
         9,
@@ -213924,7 +213924,7 @@
       "information": 0.07324826068828336
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "thriftiness",
       "responses": [
         1,
@@ -225907,7 +225907,7 @@
       "information": 0.42204271122959947
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "thinking/feeling",
       "responses": [
         5,
@@ -245273,7 +245273,7 @@
       "information": 0.1507350314886712
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "thinking/feeling",
       "responses": [
         1,
@@ -257072,7 +257072,7 @@
       "information": 0.0750237266047723
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "thinking/feeling",
       "responses": [
         9,
@@ -302980,7 +302980,7 @@
       "information": 0.05039748508322006
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "stability of self-image",
       "responses": [
         9,
@@ -308201,7 +308201,7 @@
       "information": 0.02044044370521919
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "stability of self-image",
       "responses": [
         5,
@@ -308477,7 +308477,7 @@
       "information": 0.018017620876073087
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "stability of self-image",
       "responses": [
         4,
@@ -332351,7 +332351,7 @@
       "information": 0.15499013895467195
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "sex-focus",
       "responses": [
         3,
@@ -347623,7 +347623,7 @@
       "information": 0.06234457890859946
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "sex-focus",
       "responses": [
         9,
@@ -348635,7 +348635,7 @@
       "information": 0.056034868092480594
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "sex-focus",
       "responses": [
         2,
@@ -370301,7 +370301,7 @@
       "information": 0.17587340888939335
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "sensing/intuition",
       "responses": [
         2,
@@ -377132,7 +377132,7 @@
       "information": 0.12868895798318541
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "sensing/intuition",
       "responses": [
         10,
@@ -387482,7 +387482,7 @@
       "information": 0.06850548495251074
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "sensing/intuition",
       "responses": [
         8,
@@ -416715,7 +416715,7 @@
       "information": 0.2135107042042247
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "self-esteem",
       "responses": [
         7,
@@ -417083,7 +417083,7 @@
       "information": 0.2079800886436831
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "self-esteem",
       "responses": [
         2,
@@ -444269,7 +444269,7 @@
       "information": 0.0
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "self-esteem",
       "responses": [
         10,
@@ -469408,7 +469408,7 @@
       "information": 0.0820000023667471
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "self-acceptance",
       "responses": [
         5,
@@ -474031,7 +474031,7 @@
       "information": 0.06473507247994378
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "self-acceptance",
       "responses": [
         3,
@@ -475411,7 +475411,7 @@
       "information": 0.059939802652048124
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "self-acceptance",
       "responses": [
         10,
@@ -495881,7 +495881,7 @@
       "information": 0.38874813631075655
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "security/freedom",
       "responses": [
         10,
@@ -516834,7 +516834,7 @@
       "information": 0.13141671821865497
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "security/freedom",
       "responses": [
         3,
@@ -526218,7 +526218,7 @@
       "information": 0.0709931604713854
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "security/freedom",
       "responses": [
         2,
@@ -547792,7 +547792,7 @@
       "information": 0.24049562521102544
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "religiosity",
       "responses": [
         2,
@@ -556785,7 +556785,7 @@
       "information": 0.15946852742192424
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "religiosity",
       "responses": [
         2,
@@ -556946,7 +556946,7 @@
       "information": 0.1589643586526532
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "religiosity",
       "responses": [
         7,
@@ -582062,7 +582062,7 @@
       "information": 0.4227441882601401
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "rationality",
       "responses": [
         7,
@@ -608167,7 +608167,7 @@
       "information": 0.10235791103970676
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "rationality",
       "responses": [
         3,
@@ -622082,7 +622082,7 @@
       "information": 0.0
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "rationality",
       "responses": [
         10,
@@ -644254,7 +644254,7 @@
       "information": 0.13417207787232846
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "preference for monogamy",
       "responses": [
         2,
@@ -650280,7 +650280,7 @@
       "information": 0.09309254554532334
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "preference for monogamy",
       "responses": [
         3,
@@ -666495,7 +666495,7 @@
       "information": 0.0
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "preference for monogamy",
       "responses": [
         9,
@@ -675810,7 +675810,7 @@
       "information": 0.25886405045970046
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "playfulness",
       "responses": [
         6,
@@ -695774,7 +695774,7 @@
       "information": 0.08639147690943721
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "playfulness",
       "responses": [
         2,
@@ -704974,7 +704974,7 @@
       "information": 0.042901238208214454
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "playfulness",
       "responses": [
         9,
@@ -724409,7 +724409,7 @@
       "information": 0.21949192291931474
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "persistence",
       "responses": [
         9,
@@ -735127,7 +735127,7 @@
       "information": 0.13072458237576878
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "persistence",
       "responses": [
         10,
@@ -746765,7 +746765,7 @@
       "information": 0.0647099367980534
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "persistence",
       "responses": [
         2,
@@ -767028,7 +767028,7 @@
       "information": 0.22520694901516308
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "patience",
       "responses": [
         3,
@@ -770639,7 +770639,7 @@
       "information": 0.18631527267679193
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "patience",
       "responses": [
         7,
@@ -793961,7 +793961,7 @@
       "information": 0.04330595123156766
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "patience",
       "responses": [
         10,
@@ -816685,7 +816685,7 @@
       "information": 0.112025241286721
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "optimism",
       "responses": [
         1,
@@ -833429,7 +833429,7 @@
       "information": 0.0468639439398047
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "optimism",
       "responses": [
         5,
@@ -838075,7 +838075,7 @@
       "information": 0.030157396439387557
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "optimism",
       "responses": [
         8,
@@ -869723,7 +869723,7 @@
       "information": 0.14445977385530884
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "openness to experience",
       "responses": [
         9,
@@ -874944,7 +874944,7 @@
       "information": 0.10929328276732025
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "openness to experience",
       "responses": [
         9,
@@ -881913,7 +881913,7 @@
       "information": 0.06676076611091183
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "openness to experience",
       "responses": [
         4,
@@ -891228,7 +891228,7 @@
       "information": 0.34623528916657415
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "non-interventionism/interventionism",
       "responses": [
         3,
@@ -898565,7 +898565,7 @@
       "information": 0.177954906209828
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "non-interventionism/interventionism",
       "responses": [
         6,
@@ -920070,7 +920070,7 @@
       "information": 0.06492534744519146
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "non-interventionism/interventionism",
       "responses": [
         2,
@@ -953374,7 +953374,7 @@
       "information": 0.09342424138644204
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "maturity",
       "responses": [
         4,
@@ -960205,7 +960205,7 @@
       "information": 0.06745403891708393
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "maturity",
       "responses": [
         9,
@@ -962735,7 +962735,7 @@
       "information": 0.05814175277532552
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "maturity",
       "responses": [
         7,
@@ -986333,7 +986333,7 @@
       "information": 0.18667438104862655
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "loyalty",
       "responses": [
         8,
@@ -1002111,7 +1002111,7 @@
       "information": 0.09082133254854227
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "loyalty",
       "responses": [
         2,
@@ -1010069,7 +1010069,7 @@
       "information": 0.058315929387688675
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "loyalty",
       "responses": [
         5,
@@ -1025985,7 +1025985,7 @@
       "information": 0.5196694058388772
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "love-focus",
       "responses": [
         10,
@@ -1033805,7 +1033805,7 @@
       "information": 0.3242879118072389
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "love-focus",
       "responses": [
         2,
@@ -1064579,7 +1064579,7 @@
       "information": 0.02903672851555253
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "love-focus",
       "responses": [
         4,
@@ -1070651,7 +1070651,7 @@
       "information": 0.48471153927772437
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "libertarianism/authoritarianism",
       "responses": [
         0,
@@ -1074837,7 +1074837,7 @@
       "information": 0.36289415974734784
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "libertarianism/authoritarianism",
       "responses": [
         3,
@@ -1089327,7 +1089327,7 @@
       "information": 0.1693228147511533
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "libertarianism/authoritarianism",
       "responses": [
         8,
@@ -1120377,7 +1120377,7 @@
       "information": 0.2098269231468207
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "judging/perceiving",
       "responses": [
         5,
@@ -1124310,7 +1124310,7 @@
       "information": 0.17075951921855761
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "judging/perceiving",
       "responses": [
         10,
@@ -1138708,7 +1138708,7 @@
       "information": 0.07905236752916983
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "judging/perceiving",
       "responses": [
         2,
@@ -1158373,7 +1158373,7 @@
       "information": 0.5479163250618635
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "isolationism/internationalism",
       "responses": [
         8,
@@ -1191010,7 +1191010,7 @@
       "information": 0.06351368515059255
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "isolationism/internationalism",
       "responses": [
         2,
@@ -1191286,7 +1191286,7 @@
       "information": 0.06227137956258194
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "isolationism/internationalism",
       "responses": [
         9,
@@ -1208444,7 +1208444,7 @@
       "information": 0.33830750134200754
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "introverted/extroverted",
       "responses": [
         8,
@@ -1214493,7 +1214493,7 @@
       "information": 0.2439259979513539
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "introverted/extroverted",
       "responses": [
         2,
@@ -1233882,7 +1233882,7 @@
       "information": 0.08173969296164921
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "introverted/extroverted",
       "responses": [
         9,
@@ -1249729,7 +1249729,7 @@
       "information": 0.40777387609646737
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "individualism/collectivism",
       "responses": [
         9,
@@ -1258791,7 +1258791,7 @@
       "information": 0.2167505056063111
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "individualism/collectivism",
       "responses": [
         1,
@@ -1264196,7 +1264196,7 @@
       "information": 0.16402033314377337
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "individualism/collectivism",
       "responses": [
         4,
@@ -1292785,7 +1292785,7 @@
       "information": 0.3458298680860838
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "independence",
       "responses": [
         10,
@@ -1294326,7 +1294326,7 @@
       "information": 0.2975684470205152
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "independence",
       "responses": [
         0,
@@ -1312128,7 +1312128,7 @@
       "information": 0.12894311141045686
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "independence",
       "responses": [
         8,
@@ -1346099,7 +1346099,7 @@
       "information": 0.27033909126218447
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "humility",
       "responses": [
         3,
@@ -1347870,7 +1347870,7 @@
       "information": 0.251488556739317
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "humility",
       "responses": [
         0,
@@ -1375654,7 +1375654,7 @@
       "information": 0.05064717227510249
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "humility",
       "responses": [
         9,
@@ -1383934,7 +1383934,7 @@
       "information": 0.41524404079389693
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "honesty",
       "responses": [
         1,
@@ -1397297,7 +1397297,7 @@
       "information": 0.2370697409306363
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "honesty",
       "responses": [
         10,
@@ -1416847,7 +1416847,7 @@
       "information": 0.06536845642612835
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "honesty",
       "responses": [
         5,
@@ -1449047,7 +1449047,7 @@
       "information": 0.09408092664127043
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "fitness-focus",
       "responses": [
         1,
@@ -1457672,7 +1457672,7 @@
       "information": 0.05833171482368771
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "fitness-focus",
       "responses": [
         6,
@@ -1466182,7 +1466182,7 @@
       "information": 0.0
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "fitness-focus",
       "responses": [
         3,
@@ -1478303,7 +1478303,7 @@
       "information": 0.23086131476176527
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "family-focus",
       "responses": [
         0,
@@ -1486928,7 +1486928,7 @@
       "information": 0.1570078490547852
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "family-focus",
       "responses": [
         2,
@@ -1497669,7 +1497669,7 @@
       "information": 0.09519791542301176
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "family-focus",
       "responses": [
         9,
@@ -1515793,7 +1515793,7 @@
       "information": 0.37594084682908446
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "equity/meritocracy",
       "responses": [
         9,
@@ -1535895,7 +1535895,7 @@
       "information": 0.11806890244199414
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "equity/meritocracy",
       "responses": [
         9,
@@ -1548660,7 +1548660,7 @@
       "information": 0.05611702455942169
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "equity/meritocracy",
       "responses": [
         2,
@@ -1561609,7 +1561609,7 @@
       "information": 0.24363427040038693
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "equanimity",
       "responses": [
         9,
@@ -1572511,7 +1572511,7 @@
       "information": 0.12394763621164992
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "equanimity",
       "responses": [
         2,
@@ -1590957,7 +1590957,7 @@
       "information": 0.04684706328306246
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "equanimity",
       "responses": [
         6,
@@ -1602411,7 +1602411,7 @@
       "information": 0.6854409717626617
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "environmentalism/anthropocentrism",
       "responses": [
         10,
@@ -1606873,7 +1606873,7 @@
       "information": 0.47360190698975707
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "environmentalism/anthropocentrism",
       "responses": [
         9,
@@ -1608851,7 +1608851,7 @@
       "information": 0.42197727315660316
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "environmentalism/anthropocentrism",
       "responses": [
         6,
@@ -1649331,7 +1649331,7 @@
       "information": 0.3976759371703994
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "emphasis on boundaries",
       "responses": [
         9,
@@ -1668306,7 +1668306,7 @@
       "information": 0.15180059717135602
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "emphasis on boundaries",
       "responses": [
         2,
@@ -1684636,7 +1684636,7 @@
       "information": 0.04704431989500524
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "emphasis on boundaries",
       "responses": [
         6,
@@ -1694135,7 +1694135,7 @@
       "information": 0.43738003153091576
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "empathy",
       "responses": [
         1,
@@ -1694526,7 +1694526,7 @@
       "information": 0.4286816967495707
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "empathy",
       "responses": [
         9,
@@ -1733718,7 +1733718,7 @@
       "information": 0.0
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "empathy",
       "responses": [
         6,
@@ -1758604,7 +1758604,7 @@
       "information": 0.08469156212604265
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "emotional openness in relationships",
       "responses": [
         9,
@@ -1761755,7 +1761755,7 @@
       "information": 0.0745981209876152
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "emotional openness in relationships",
       "responses": [
         5,
@@ -1776245,7 +1776245,7 @@
       "information": 0.0
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "emotional openness in relationships",
       "responses": [
         2,
@@ -1796163,7 +1796163,7 @@
       "information": 0.10093338376925526
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "drug-friendliness",
       "responses": [
         5,
@@ -1810446,7 +1810446,7 @@
       "information": 0.050095361381437054
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "drug-friendliness",
       "responses": [
         3,
@@ -1818565,7 +1818565,7 @@
       "information": 0.020084010796171503
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "drug-friendliness",
       "responses": [
         10,
@@ -1827995,7 +1827995,7 @@
       "information": 0.23926279299199352
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "career-focus",
       "responses": [
         2,
@@ -1832020,7 +1832020,7 @@
       "information": 0.18622663964610792
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "career-focus",
       "responses": [
         9,
@@ -1837425,7 +1837425,7 @@
       "information": 0.14181244020177813
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "career-focus",
       "responses": [
         6,
@@ -1886553,7 +1886553,7 @@
       "information": 0.15351326548998098
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "anti-neurotic/neurotic",
       "responses": [
         3,
@@ -1897432,7 +1897432,7 @@
       "information": 0.08154795025824077
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "anti-neurotic/neurotic",
       "responses": [
         2,
@@ -1908886,7 +1908886,7 @@
       "information": 0.019997394674302588
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "anti-neurotic/neurotic",
       "responses": [
         9,
@@ -1921559,7 +1921559,7 @@
       "information": 0.2794843735817249
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "anti-conscientious/conscientious",
       "responses": [
         2,
@@ -1925170,7 +1925170,7 @@
       "information": 0.2245569581816805
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "anti-conscientious/conscientious",
       "responses": [
         7,
@@ -1936187,7 +1936187,7 @@
       "information": 0.12736194868530074
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "anti-conscientious/conscientious",
       "responses": [
         9,
@@ -1956933,7 +1956933,7 @@
       "information": 0.632639010306498
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "anti-avoidant attachment/avoidant attachment",
       "responses": [
         9,
@@ -1988696,7 +1988696,7 @@
       "information": 0.10503301883607177
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "anti-avoidant attachment/avoidant attachment",
       "responses": [
         8,
@@ -1994791,7 +1994791,7 @@
       "information": 0.06359803175597395
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "anti-avoidant attachment/avoidant attachment",
       "responses": [
         5,
@@ -2022368,7 +2022368,7 @@
       "information": 0.15672756154699954
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "anti-anxious attachment/anxious attachment",
       "responses": [
         2,
@@ -2034190,7 +2034190,7 @@
       "information": 0.0844956799733699
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "anti-anxious attachment/anxious attachment",
       "responses": [
         10,
@@ -2040952,7 +2040952,7 @@
       "information": 0.046832204458929494
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "anti-anxious attachment/anxious attachment",
       "responses": [
         6,
@@ -2054591,7 +2054591,7 @@
       "information": 0.2861945482648819
     },
     {
-      "question": "Is \"work-life\" balance just a phrase that lazy people use?",
+      "question": "Is \"work-life balance\" just a phrase that lazy people use?",
       "trait": "anti-agreeable/agreeable",
       "responses": [
         2,
@@ -2068529,7 +2068529,7 @@
       "information": 0.13882976883917664
     },
     {
-      "question": "Should we allow genetically modified organisms (GMOs) in our food supply?",
+      "question": "Should we allow genetically modified organisms in our food supply?",
       "trait": "anti-agreeable/agreeable",
       "responses": [
         7,
@@ -2079293,7 +2079293,7 @@
       "information": 0.06989458304326077
     },
     {
-      "question": "Do you believe that \"alone time\" is an essential ingredient in a successful relationship?",
+      "question": "Do you believe that alone time is an essential ingredient in a successful relationship?",
       "trait": "anti-agreeable/agreeable",
       "responses": [
         9,
