@@ -63,6 +63,11 @@ do_test () {
     ('duolicious.app', '$user1id', $days_ago_3, ''),
     ('duolicious.app', '$user2id', $days_ago_3, ''),
     ('duolicious.app', '$user3id', $days_ago_2, '')
+  ON CONFLICT (server, username) DO UPDATE SET
+    server   = EXCLUDED.server,
+    username = EXCLUDED.username,
+    seconds  = EXCLUDED.seconds,
+    state    = EXCLUDED.state
   " duo_chat
 
   sleep 2
