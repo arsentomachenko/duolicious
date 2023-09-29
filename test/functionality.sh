@@ -5,7 +5,5 @@ cd "$script_dir"
 
 set -e
 
-for t in ./functionality/*.sh
-do
-  "$t"
-done
+./functionality1.sh
+./functionality2.sh
