@@ -7,3 +7,4 @@ set -e
 
 ./functionality1.sh
 ./functionality2.sh
+./functionality3.sh
