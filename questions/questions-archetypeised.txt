@@ -5889,7 +5889,7 @@
       "information": 0.37306214166112855
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Wholesomeness",
       "responses": [
         0,
@@ -37813,7 +37813,7 @@
       "information": 0.06035736026731131
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Wholesomeness",
       "responses": [
         9,
@@ -38181,7 +38181,7 @@
       "information": 0.05809264111473683
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Wholesomeness",
       "responses": [
         5,
@@ -59617,7 +59617,7 @@
       "information": 0.20824880592371428
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Trust",
       "responses": [
         5,
@@ -66057,7 +66057,7 @@
       "information": 0.15349093200538844
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Trust",
       "responses": [
         5,
@@ -77465,7 +77465,7 @@
       "information": 0.08755542144946443
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Trust",
       "responses": [
         7,
@@ -104260,7 +104260,7 @@
       "information": 0.24379289190593204
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Traditionalism about Love",
       "responses": [
         0,
@@ -126363,7 +126363,7 @@
       "information": 0.07780854250040858
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Traditionalism about Love",
       "responses": [
         10,
@@ -134988,7 +134988,7 @@
       "information": 0.025021667316425883
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Traditionalism about Love",
       "responses": [
         5,
@@ -157321,7 +157321,7 @@
       "information": 0.1769554480472654
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Thrill-seeking",
       "responses": [
         5,
@@ -164888,7 +164888,7 @@
       "information": 0.11811528356093223
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Thrill-seeking",
       "responses": [
         3,
@@ -173076,7 +173076,7 @@
       "information": 0.07196705903375658
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Thrill-seeking",
       "responses": [
         5,
@@ -184852,7 +184852,7 @@
       "information": 0.6477338470192393
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Thriftiness",
       "responses": [
         10,
@@ -198100,7 +198100,7 @@
       "information": 0.2066968409918974
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Thriftiness",
       "responses": [
         5,
@@ -213372,7 +213372,7 @@
       "information": 0.10461522951540972
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Thriftiness",
       "responses": [
         0,
@@ -242214,7 +242214,7 @@
       "information": 0.22789882930730743
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Thinking/Feeling",
       "responses": [
         8,
@@ -258843,7 +258843,7 @@
       "information": 0.09708740607979333
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Thinking/Feeling",
       "responses": [
         3,
@@ -265191,7 +265191,7 @@
       "information": 0.06334615179910208
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Thinking/Feeling",
       "responses": [
         2,
@@ -288145,7 +288145,7 @@
       "information": 0.20193489257610983
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Stability of Self-image",
       "responses": [
         5,
@@ -297920,7 +297920,7 @@
       "information": 0.11706498342712288
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Stability of Self-image",
       "responses": [
         3,
@@ -301370,7 +301370,7 @@
       "information": 0.10018221726727289
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Stability of Self-image",
       "responses": [
         8,
@@ -344357,7 +344357,7 @@
       "information": 0.13282349564027654
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Sex Focus",
       "responses": [
         5,
@@ -345576,7 +345576,7 @@
       "information": 0.12514065616877845
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Sex Focus",
       "responses": [
         5,
@@ -355305,7 +355305,7 @@
       "information": 0.0738889388076713
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Sex Focus",
       "responses": [
         2,
@@ -405353,7 +405353,7 @@
       "information": 0.04765994304664803
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Sensing/Intuition",
       "responses": [
         7,
@@ -407170,7 +407170,7 @@
       "information": 0.04007380714924369
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Sensing/Intuition",
       "responses": [
         3,
@@ -410114,7 +410114,7 @@
       "information": 0.023763768427565474
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Sensing/Intuition",
       "responses": [
         5,
@@ -441900,7 +441900,7 @@
       "information": 0.12894311141045686
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Self-esteem",
       "responses": [
         6,
@@ -456390,7 +456390,7 @@
       "information": 0.03521697167472565
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Self-esteem",
       "responses": [
         8,
@@ -460714,7 +460714,7 @@
       "information": 0.0
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Self-esteem",
       "responses": [
         1,
@@ -482794,7 +482794,7 @@
       "information": 0.09314269483136925
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Self-acceptance",
       "responses": [
         5,
@@ -486819,7 +486819,7 @@
       "information": 0.0757515086978379
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Self-acceptance",
       "responses": [
         3,
@@ -491856,7 +491856,7 @@
       "information": 0.05818358977098889
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Self-acceptance",
       "responses": [
         2,
@@ -529921,7 +529921,7 @@
       "information": 0.1570322133999543
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Security/Freedom",
       "responses": [
         5,
@@ -547102,7 +547102,7 @@
       "information": 0.05081115105104281
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Security/Freedom",
       "responses": [
         1,
@@ -548183,7 +548183,7 @@
       "information": 0.042548304761260175
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Security/Freedom",
       "responses": [
         7,
@@ -588134,7 +588134,7 @@
       "information": 0.07053159968729561
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Religiosity",
       "responses": [
         4,
@@ -592182,7 +592182,7 @@
       "information": 0.04947818418380981
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Religiosity",
       "responses": [
         1,
@@ -598047,7 +598047,7 @@
       "information": 0.0
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Religiosity",
       "responses": [
         7,
@@ -625877,7 +625877,7 @@
       "information": 0.12279013104293213
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Rationality",
       "responses": [
         0,
@@ -634709,7 +634709,7 @@
       "information": 0.07290758622925869
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Rationality",
       "responses": [
         5,
@@ -639010,7 +639010,7 @@
       "information": 0.05194596908413926
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Rationality",
       "responses": [
         2,
@@ -663045,7 +663045,7 @@
       "information": 0.15397085214157127
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Preference for Monogamy",
       "responses": [
         0,
@@ -680272,7 +680272,7 @@
       "information": 0.05814134254007022
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Preference for Monogamy",
       "responses": [
         5,
@@ -683883,7 +683883,7 @@
       "information": 0.042141383766291896
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Preference for Monogamy",
       "responses": [
         5,
@@ -719832,7 +719832,7 @@
       "information": 0.09322770416213155
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Playfulness",
       "responses": [
         3,
@@ -729745,7 +729745,7 @@
       "information": 0.04628768551344059
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Playfulness",
       "responses": [
         5,
@@ -734506,7 +734506,7 @@
       "information": 0.015809132386626207
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Playfulness",
       "responses": [
         5,
@@ -751020,7 +751020,7 @@
       "information": 0.2161479148827636
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Persistence",
       "responses": [
         5,
@@ -765211,7 +765211,7 @@
       "information": 0.10721115258450142
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Persistence",
       "responses": [
         6,
@@ -781403,7 +781403,7 @@
       "information": 0.0
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Persistence",
       "responses": [
         5,
@@ -801735,7 +801735,7 @@
       "information": 0.1450375062066941
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Patience",
       "responses": [
         1,
@@ -823332,7 +823332,7 @@
       "information": 0.0379902269112298
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Patience",
       "responses": [
         7,
@@ -826805,7 +826805,7 @@
       "information": 0.01674169937548095
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Patience",
       "responses": [
         7,
@@ -845780,7 +845780,7 @@
       "information": 0.23204110125512778
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Openness to Experience",
       "responses": [
         7,
@@ -857280,7 +857280,7 @@
       "information": 0.12995777557752972
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Openness to Experience",
       "responses": [
         3,
@@ -857533,7 +857533,7 @@
       "information": 0.12848480988241937
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Openness to Experience",
       "responses": [
         5,
@@ -894816,7 +894816,7 @@
       "information": 0.11147186761961517
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Non-interventionism/Interventionism",
       "responses": [
         5,
@@ -897806,7 +897806,7 @@
       "information": 0.09624709777803403
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Non-interventionism/Interventionism",
       "responses": [
         5,
@@ -918966,7 +918966,7 @@
       "information": 0.0
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Non-interventionism/Interventionism",
       "responses": [
         5,
@@ -935020,7 +935020,7 @@
       "information": 0.19553652593957188
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Neuroticism",
       "responses": [
         7,
@@ -954547,7 +954547,7 @@
       "information": 0.0597079120783679
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Neuroticism",
       "responses": [
         4,
@@ -955260,7 +955260,7 @@
       "information": 0.05678250917245589
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Neuroticism",
       "responses": [
         6,
@@ -991807,7 +991807,7 @@
       "information": 0.07308303296560775
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Maturity",
       "responses": [
         5,
@@ -995556,7 +995556,7 @@
       "information": 0.060688734380802994
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Maturity",
       "responses": [
         1,
@@ -1009172,7 +1009172,7 @@
       "information": 0.017491597241288237
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Maturity",
       "responses": [
         5,
@@ -1030815,7 +1030815,7 @@
       "information": 0.13695081963550634
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Loyalty",
       "responses": [
         0,
@@ -1033920,7 +1033920,7 @@
       "information": 0.12279367849767336
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Loyalty",
       "responses": [
         5,
@@ -1051308,7 +1051308,7 @@
       "information": 0.04765378896901187
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Loyalty",
       "responses": [
         2,
@@ -1077827,7 +1077827,7 @@
       "information": 0.2362271490889758
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Love Focus",
       "responses": [
         6,
@@ -1084612,7 +1084612,7 @@
       "information": 0.16887050572258638
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Love Focus",
       "responses": [
         0,
@@ -1103978,7 +1103978,7 @@
       "information": 0.02903672851555253
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Love Focus",
       "responses": [
         6,
@@ -1134292,7 +1134292,7 @@
       "information": 0.11810941580008696
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Libertarianism/Authoritarianism",
       "responses": [
         0,
@@ -1140065,7 +1140065,7 @@
       "information": 0.0794183529632109
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Libertarianism/Authoritarianism",
       "responses": [
         2,
@@ -1140870,7 +1140870,7 @@
       "information": 0.07513711329741862
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Libertarianism/Authoritarianism",
       "responses": [
         6,
@@ -1168102,7 +1168102,7 @@
       "information": 0.1275031641234645
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Judging/Perceiving",
       "responses": [
         4,
@@ -1170586,7 +1170586,7 @@
       "information": 0.1136804125843846
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Judging/Perceiving",
       "responses": [
         2,
@@ -1194161,7 +1194161,7 @@
       "information": 0.015525134803638402
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Judging/Perceiving",
       "responses": [
         8,
@@ -1230133,7 +1230133,7 @@
       "information": 0.07993273636748965
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Isolationism/Internationalism",
       "responses": [
         4,
@@ -1230432,7 +1230432,7 @@
       "information": 0.0779055088467012
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Isolationism/Internationalism",
       "responses": [
         3,
@@ -1238137,7 +1238137,7 @@
       "information": 0.042750596137055286
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Isolationism/Internationalism",
       "responses": [
         5,
@@ -1258653,7 +1258653,7 @@
       "information": 0.23878601119687054
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Introversion/Extraversion",
       "responses": [
         5,
@@ -1263184,7 +1263184,7 @@
       "information": 0.18137218983024578
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Introversion/Extraversion",
       "responses": [
         2,
@@ -1270935,7 +1270935,7 @@
       "information": 0.12618095995268327
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Introversion/Extraversion",
       "responses": [
         5,
@@ -1310334,7 +1310334,7 @@
       "information": 0.15588850881421185
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Individualism/Collectivism",
       "responses": [
         8,
@@ -1331149,7 +1331149,7 @@
       "information": 0.04129043813471964
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Individualism/Collectivism",
       "responses": [
         4,
@@ -1336416,7 +1336416,7 @@
       "information": 0.0
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Individualism/Collectivism",
       "responses": [
         2,
@@ -1352102,7 +1352102,7 @@
       "information": 0.17902974634915303
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Independence",
       "responses": [
         2,
@@ -1354816,7 +1354816,7 @@
       "information": 0.16023091826355237
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Independence",
       "responses": [
         5,
@@ -1373745,7 +1373745,7 @@
       "information": 0.058315929387688675
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Independence",
       "responses": [
         7,
@@ -1415628,7 +1415628,7 @@
       "information": 0.10339701927554273
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Humility",
       "responses": [
         0,
@@ -1416801,7 +1416801,7 @@
       "information": 0.09691505934242031
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Humility",
       "responses": [
         1,
@@ -1420113,7 +1420113,7 @@
       "information": 0.07657059270590028
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Humility",
       "responses": [
         7,
@@ -1449208,7 +1449208,7 @@
       "information": 0.22121119237769782
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Honesty",
       "responses": [
         10,
@@ -1452612,7 +1452612,7 @@
       "information": 0.1847999715920459
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Honesty",
       "responses": [
         4,
@@ -1457051,7 +1457051,7 @@
       "information": 0.14446277182476758
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Honesty",
       "responses": [
         5,
@@ -1486813,7 +1486813,7 @@
       "information": 0.17703308539588658
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Fitness Focus",
       "responses": [
         6,
@@ -1515333,7 +1515333,7 @@
       "information": 0.03893798670347218
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Fitness Focus",
       "responses": [
         0,
@@ -1520232,7 +1520232,7 @@
       "information": 0.0
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Fitness Focus",
       "responses": [
         5,
@@ -1541553,7 +1541553,7 @@
       "information": 0.1473606313550281
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Family Focus",
       "responses": [
         2,
@@ -1550362,7 +1550362,7 @@
       "information": 0.09777077203843176
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Family Focus",
       "responses": [
         5,
@@ -1557952,7 +1557952,7 @@
       "information": 0.06101745429257527
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Family Focus",
       "responses": [
         5,
@@ -1580791,7 +1580791,7 @@
       "information": 0.1800253968687727
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Equity/Meritocracy",
       "responses": [
         5,
@@ -1600525,7 +1600525,7 @@
       "information": 0.0647099367980534
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Equity/Meritocracy",
       "responses": [
         2,
@@ -1600686,7 +1600686,7 @@
       "information": 0.06389726303127474
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Equity/Meritocracy",
       "responses": [
         5,
@@ -1624606,7 +1624606,7 @@
       "information": 0.1722836753132147
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Equanimity",
       "responses": [
         2,
@@ -1630678,7 +1630678,7 @@
       "information": 0.12925185283309426
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Equanimity",
       "responses": [
         1,
@@ -1650205,7 +1650205,7 @@
       "information": 0.045758483926498617
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Equanimity",
       "responses": [
         7,
@@ -1667662,7 +1667662,7 @@
       "information": 0.3938494469099336
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Environmentalism/Anthropocentrism",
       "responses": [
         4,
@@ -1678265,7 +1678265,7 @@
       "information": 0.20824058044258822
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Environmentalism/Anthropocentrism",
       "responses": [
         7,
@@ -1678334,7 +1678334,7 @@
       "information": 0.20729885269907775
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Environmentalism/Anthropocentrism",
       "responses": [
         2,
@@ -1712305,7 +1712305,7 @@
       "information": 0.3733462204339658
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Emphasis on Boundaries",
       "responses": [
         0,
@@ -1737352,7 +1737352,7 @@
       "information": 0.092082090551482
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Emphasis on Boundaries",
       "responses": [
         6,
@@ -1746460,7 +1746460,7 @@
       "information": 0.028020697981022163
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Emphasis on Boundaries",
       "responses": [
         6,
@@ -1766539,7 +1766539,7 @@
       "information": 0.27962712030198456
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Empathy",
       "responses": [
         2,
@@ -1775877,7 +1775877,7 @@
       "information": 0.1923469326537239
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Empathy",
       "responses": [
         7,
@@ -1779672,7 +1779672,7 @@
       "information": 0.1568596718678064
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Empathy",
       "responses": [
         3,
@@ -1810515,7 +1810515,7 @@
       "information": 0.1489225203720326
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Emotional Openness in Relationships",
       "responses": [
         3,
@@ -1842830,7 +1842830,7 @@
       "information": 0.0
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Emotional Openness in Relationships",
       "responses": [
         6,
@@ -1843405,7 +1843405,7 @@
       "information": 0.0
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Emotional Openness in Relationships",
       "responses": [
         2,
@@ -1865255,7 +1865255,7 @@
       "information": 0.07513413609066796
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Drug Friendliness",
       "responses": [
         5,
@@ -1865807,7 +1865807,7 @@
       "information": 0.07443472351270689
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Drug Friendliness",
       "responses": [
         5,
@@ -1886760,7 +1886760,7 @@
       "information": 0.0
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Drug Friendliness",
       "responses": [
         5,
@@ -1906816,7 +1906816,7 @@
       "information": 0.19417897097640888
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Conscientiousness",
       "responses": [
         4,
@@ -1917166,7 +1917166,7 @@
       "information": 0.11057908580844356
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Conscientiousness",
       "responses": [
         3,
@@ -1934347,7 +1934347,7 @@
       "information": 0.0
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Conscientiousness",
       "responses": [
         8,
@@ -1952908,7 +1952908,7 @@
       "information": 0.13126006176773686
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Career Focus",
       "responses": [
         5,
@@ -1956979,7 +1956979,7 @@
       "information": 0.1100835788143176
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Career Focus",
       "responses": [
         2,
@@ -1973654,7 +1973654,7 @@
       "information": 0.041104875002746954
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Career Focus",
       "responses": [
         6,
@@ -2014962,7 +2014962,7 @@
       "information": 0.11177826881361197
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Avoidant Attachment",
       "responses": [
         6,
@@ -2017216,7 +2017216,7 @@
       "information": 0.09801406025895437
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Avoidant Attachment",
       "responses": [
         5,
@@ -2023081,7 +2023081,7 @@
       "information": 0.05975379169998232
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Avoidant Attachment",
       "responses": [
         2,
@@ -2050083,7 +2050083,7 @@
       "information": 0.15128346655059063
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Anxious Attachment",
       "responses": [
         0,
@@ -2061514,7 +2061514,7 @@
       "information": 0.08405196639025247
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Anxious Attachment",
       "responses": [
         7,
@@ -2068368,7 +2068368,7 @@
       "information": 0.052875944351407855
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Anxious Attachment",
       "responses": [
         8,
@@ -2098659,7 +2098659,7 @@
       "information": 0.1440778595456942
     },
     {
-      "question": "Should a pet in the bed be a mutual decision or it\u2019s up to the pet\u2019s favorite human?",
+      "question": "Should a pet in the bed be a mutual decision rather than leaving it up to the pet\u2019s favorite human?",
       "trait": "Agreeableness",
       "responses": [
         5,
@@ -2099395,7 +2099395,7 @@
       "information": 0.1385352645539934
     },
     {
-      "question": "Is \"borrowing\" your roommate's food without asking is just part of living together?",
+      "question": "Is \"borrowing\" your roommate's food without asking just part of living together?",
       "trait": "Agreeableness",
       "responses": [
         2,
@@ -2107238,7 +2107238,7 @@
       "information": 0.08511641279723878
     },
     {
-      "question": "Are you debt-free, or do you have loans and debts to manage?",
+      "question": "Are you debt-free?",
       "trait": "Agreeableness",
       "responses": [
         6,
